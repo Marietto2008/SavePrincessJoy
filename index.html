@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061c26"><meta name="referrer" content="no-referrer">
+<title>Princessofpersia · L’Acquedotto</title>
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icona-192.png">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<main id="menu">
+<section id="cover">
+<div class="land"></div><canvas id="portrait" width="600" height="570"></canvas>
+<div class="brand"><div class="over">◆　PRINCESSOFPERSIA　◆</div><h1>L’Acquedotto</h1></div>
+</section>
+<section class="panel">
+<div class="row"><button id="rivedi">▷ Prologo</button><button class="music">♫ Musica</button><button id="install" hidden>Installa</button></div>
+<div class="chapters"><button id="prev" aria-label="Quadro precedente">‹</button><div><small id="number"></small><h2 id="chapter"></h2></div><button id="next" aria-label="Quadro successivo">›</button></div>
+<button class="gold" id="start">Gioca</button>
+<div class="modes"><button id="practice">Duello libero</button><button id="multi">Due giocatori</button></div>
+<button id="solve" class="link">Mostra soluzione</button>
+<div class="foot" id="offline">EDIZIONE MOBILE　·　10</div>
+</section></main>
+<section id="lobby" class="overlay" hidden>
+<div class="card">
+<small>DUELLO ONLINE　·　1 CONTRO 1</small><h2 id="roomTitle">Sfida un amico</h2>
+<p id="info">Tu sei il principe. Chi apre il tuo invito gioca come visir. Entrambi potete creare una stanza.</p>
+<div id="invites"><button id="host" class="gold">Crea stanza</button>
+<div class="row"><input type="text" id="code" placeholder="Codice o link ricevuto" autocomplete="off" spellcheck="false" aria-label="Codice o link"><button id="join">Entra</button></div></div>
+<div id="shareBox" hidden><output id="pin"></output><div class="modes"><button id="copy">Copia link</button><button id="share">Condividi</button></div></div>
+<button id="local">Wi-Fi senza relay</button>
+<div id="lan" hidden><div id="sent" hidden><input readonly id="out" aria-label="Codice da inviare"><button id="copyLan">Copia codice</button></div>
+<button id="offer">Principe · Crea offerta</button>
+<input id="remote" autocomplete="off" spellcheck="false" aria-label="Codice ricevuto">
+<button id="answer">Visir · Genera risposta</button><button id="accept">Collega i telefoni</button></div>
+<p id="netInfo" role="status"></p>
+<div class="row"><button id="back">‹ Menu</button><button class="music">♫ Musica</button><button id="retry" hidden>Ricollega</button></div>
+<p class="fine">Invita solo persone di fiducia. Il collegamento diretto WebRTC può mostrare il tuo IP all’altro giocatore. La modalità Internet usa relay Nostr e servizi STUN pubblici. La modalità Wi-Fi usa solo i due codici.</p>
+</div></section>
+<main id="game" hidden>
+<header><button id="home">‹ Menu</button><strong id="stage"></strong><button id="depth">2,5D</button><button class="music">♫</button><button id="full" aria-label="Schermo intero">⛶</button><button id="pause" aria-label="Pausa">Ⅱ</button></header>
+<div id="frame"><canvas id="world" width="1120" height="700"></canvas><div id="hint"></div></div>
+<div id="controls"><div><button data-key="1" aria-label="Sinistra">←</button><button data-key="2" aria-label="Destra">→</button></div>
+<div><button data-key="4" id="up">Sali</button><button data-key="8" id="act" class="gold">Salta</button></div></div>
+<section class="overlay" id="notice" hidden><div class="card"><small id="subtitle"></small><h2 id="title"></h2><p id="message"></p><button id="go" class="gold">Riprendi</button><button id="close">Torna al menu</button></div></section>
+</main>
+<div id="prologo" hidden role="dialog" aria-label="Il rapimento della principessa">
+<canvas id="film" width="1600" height="900"></canvas><div id="attesa" role="status">L’acquedotto</div>
+<div class="comandi"><button id="suono">Attiva audio</button><button id="pausa">Pausa</button><button id="salta">Salta ›</button></div></div>
+<audio id="song" preload="none" loop src="sera.mp3"></audio>
+<script src="prospettiva.js"></script><script src="arte.js"></script><script src="spade.js"></script><script src="quadri.js"></script><script src="online.js"></script><script src="gioco.js"></script>
+<script src="regia.js"></script><script src="intro.js"></script>
+</body></html>
